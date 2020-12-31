@@ -15,5 +15,5 @@ This uses a number of modules installed by composer
 `sudo apt-get install php-xml`
 `sudo apt-get install php7.4-zip`
 
-in the web directory
+in the web root directory which should pull all the extra modules into the configuration under vendor
 `composer install`
